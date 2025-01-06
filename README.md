@@ -4,13 +4,13 @@ Welcome to my repository.
 
 This project showcases my solution for an assignment from the [Object-Oriented Programming in C++: Functions](https://www.coursera.org/learn/cplusplus-crypto-iii?specialization=object-oriented-programming-s12n) course, part of the [Object-Oriented Programming in C++ Specialization](https://www.coursera.org/specializations/object-oriented-programming-s12n) on Coursera.
 
-## Project Overview
+## 📊 Project Overview
 
 The program reads a CSV file line by line, tokenizes the values, and converts them into the appropriate data types. This process ensures efficient and accurate data handling, which is essential for various applications.
 
 The dataset used for this project is from [Kaggle](https://www.kaggle.com/datasets/everydaycodings/multi-platform-online-courses-dataset/). It contains information about online courses offered on Coursera. Each entry includes the following details (we have 9 tokens): Partner, Course, Skills, the course Rating, Review Count, Difficulty level, Certificate Type, Course Duration, Course Credit Eligibility.
 
-## Program Capabilities
+## 🛠️ Program Capabilities
 
 - Reading and tokenizing the raw CSV data (Coursera.csv).
 - Defining classes with data members (coursesClass.h, coursesClass.cpp).
@@ -24,20 +24,20 @@ The dataset used for this project is from [Kaggle](https://www.kaggle.com/datase
   6. Course(s) with the highest review count.
   7. Course(s) with the lowest review count.
 
-## Key Features
+## 🔑 Key Features
 
 - **CSV File Handling**: Efficiently reads and processes CSV files.
 - **Data Type Conversion**: Converts tokenized values into appropriate data types.
 - **Object-Oriented Design**: Demonstrates the application of object-oriented programming principles in C++.
 
-## Skills Demonstrated
+## 💼 Skills Demonstrated 
 
 - C++ Programming
 - Data Processing
 - Object-Oriented Programming
 - Problem-Solving
 
-## Certification
+## 🎓 Certification
 
 I have successfully completed the Object-Oriented Programming Specialization from the University of London & Goldsmiths, University of London. You can view my certificate [here](https://www.coursera.org/account/accomplishments/specialization/6A2SNU9HYQ2L).
 

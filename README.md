@@ -39,5 +39,5 @@ The dataset used for this project is from [Kaggle](https://www.kaggle.com/datase
 
 ## 🎓 Certification
 
-I have successfully completed the Object-Oriented Programming Specialization from the University of London & Goldsmiths, University of London. You can view my certificate [here](https://www.coursera.org/account/accomplishments/specialization/6A2SNU9HYQ2L).
+I have successfully completed the ***Object-Oriented Programming Specialization*** from the **_University of London & Goldsmiths, University of London_** on Coursera. You can view my certificate [here](https://www.coursera.org/account/accomplishments/specialization/6A2SNU9HYQ2L).
 

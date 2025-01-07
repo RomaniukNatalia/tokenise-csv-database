@@ -24,7 +24,7 @@ The dataset used for this project is from [Kaggle](https://www.kaggle.com/datase
   6. Course(s) with the highest review count.
   7. Course(s) with the lowest review count.
 
-![Example Screenshot](blob:https://github.com/RomaniukNatalia/tokenise-csv-database/blob/main/screenshot.png)
+![Example Screenshot](https://github.com/RomaniukNatalia/tokenise-csv-database/blob/19287a7bbd1f837c16dce26105de74bda2c5b5cb/screenshot.png)
 
 ## 🔑 Key Features
 

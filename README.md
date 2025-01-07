@@ -26,6 +26,16 @@ The dataset used for this project is from [Kaggle](https://www.kaggle.com/datase
 
 ![Example Screenshot](https://github.com/RomaniukNatalia/tokenise-csv-database/blob/19287a7bbd1f837c16dce26105de74bda2c5b5cb/screenshot.png)
 
+## Compilation and Running the Program
+
+To clean the previous builds, compile the program, and run the executable, use the following commands:
+
+```sh
+make clean
+make
+make run
+```
+
 ## 🔑 Key Features
 
 - **CSV File Handling**: Efficiently reads and processes CSV files.

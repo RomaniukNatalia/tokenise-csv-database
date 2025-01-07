@@ -10,7 +10,7 @@
 std::vector<std::string> tokenise(std::string csvLine, char separator)
 {
     std::vector<std::string> tokens;
-    signed int start, end;
+    unsigned int start, end;
     start = csvLine.find_first_not_of(separator, 0);
     std::string token;
     //====FIRST TWO TOKENS=================
@@ -180,7 +180,7 @@ int computeLowRating(std::vector<coursesClass>& courses)
         return -1;
     }else{
         int low = 0;
-        for(int i = 1; i < courses.size(); ++i)
+        for(std::size_t i = 1; i < courses.size(); ++i)
         {
             if(courses.at(low).GetRating() > courses.at(i).GetRating())
             {
@@ -199,7 +199,7 @@ int computeHighRating(std::vector<coursesClass>& courses)
         return -1;
     }else{
         int high = 0;
-        for(int i = 1; i < courses.size(); ++i)
+        for(std::size_t i = 1; i < courses.size(); ++i)
         {
             if(courses.at(high).GetRating() < courses.at(i).GetRating())
             {
@@ -218,7 +218,7 @@ int computeLowReviewCount(std::vector<coursesClass>& courses)
         return -1;
     }else{
         int low = 0;
-        for(int i = 1; i < courses.size(); ++i)
+        for(std::size_t i = 1; i < courses.size(); ++i)
         {
             if(courses.at(low).GetReview_count() > courses.at(i).GetReview_count())
             {
@@ -237,7 +237,7 @@ int computeHighReviewCount(std::vector<coursesClass>& courses)
         return -1;
     }else{
         int high = 0;
-        for(int i = 1; i < courses.size(); ++i)
+        for(std::size_t i = 1; i < courses.size(); ++i)
         {
             if(courses.at(high).GetReview_count() < courses.at(i).GetReview_count())
             {
@@ -257,7 +257,7 @@ void SummaryStatisctics(std::vector<coursesClass>& courses)
     double max_rating = courses.at(computeHighRating(courses)).GetRating();
     std::cout << "Course(s) with the highest rating = " << max_rating
               << ": " << std::endl;
-    for(int i = 0; i < courses.size(); i++){
+    for(std::size_t i = 0; i < courses.size(); i++){
         if(courses.at(i).GetRating() == max_rating)
         {
             courses.at(i).PrintCourse();
@@ -268,7 +268,7 @@ void SummaryStatisctics(std::vector<coursesClass>& courses)
     double min_rating = courses.at(computeLowRating(courses)).GetRating();
     std::cout << "Course(s) with the lowest rating = " << min_rating
               << ": " << std::endl;
-    for(int i = 0; i < courses.size(); i++){
+    for(std::size_t i = 0; i < courses.size(); i++){
         if(courses.at(i).GetRating() == min_rating)
         {
             courses.at(i).PrintCourse();
@@ -280,7 +280,7 @@ void SummaryStatisctics(std::vector<coursesClass>& courses)
             courses.at(computeHighReviewCount(courses)).GetReview_count();
     std::cout << "Course(s) with the highest review count = " << max_review_count
               << ": " << std::endl;
-    for(int i = 0; i < courses.size(); i++){
+    for(std::size_t i = 0; i < courses.size(); i++){
         if(courses.at(i).GetReview_count() == max_review_count)
         {
             courses.at(i).PrintCourse();
@@ -292,7 +292,7 @@ void SummaryStatisctics(std::vector<coursesClass>& courses)
             courses.at(computeLowReviewCount(courses)).GetReview_count();
     std::cout << "Course(s) with the lowest review count = " << min_review_count
               << ": " << std::endl;
-    for(int i = 0; i < courses.size(); i++){
+    for(std::size_t i = 0; i < courses.size(); i++){
         if(courses.at(i).GetReview_count() == min_review_count)
         {
             courses.at(i).PrintCourse();

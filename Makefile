@@ -1,13 +1,13 @@
 # Variables
 CXX = g++
-CXXFLAGS = -Wall --std=c++11
+CXXFLAGS = -Wall --std=c++11 -Iinclude
 
 # Source files
-SRCS = coursesClass.cpp main.cpp
-OBJS = $(SRCS:.cpp=.o)
+SRCS = src/main.cpp src/coursesClass.cpp
+OBJS = $(SRCS:src/%.cpp=build/%.o)
 
 # Executable
-EXEC = program
+EXEC = build/program
 
 # Default target
 all: $(EXEC)
@@ -17,7 +17,7 @@ $(EXEC): $(OBJS)
 	$(CXX) $(CXXFLAGS) -o $@ $^
 
 # Compile .cpp files to .o files
-%.o: %.cpp
+build/%.o: src/%.cpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 # Clean up object files and executable

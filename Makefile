@@ -4,19 +4,21 @@ CXXFLAGS = -Wall --std=c++11 -Iinclude
 
 # Source files
 SRCS = src/main.cpp src/coursesClass.cpp
+
+# Object files
 OBJS = $(SRCS:src/%.cpp=build/%.o)
 
-# Executable
+# Executable name
 EXEC = build/program
 
 # Default target
 all: $(EXEC)
 
-# Link object files to create executable
+# Rule to build the executable
 $(EXEC): $(OBJS)
 	$(CXX) $(CXXFLAGS) -o $@ $^
 
-# Compile .cpp files to .o files
+# Rule to compile object files
 build/%.o: src/%.cpp
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 

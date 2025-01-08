@@ -35,7 +35,19 @@ make clean
 make
 make run
 ```
-
+## Project Structure
+```
+tokenise-csv-database/
+├── Makefile
+├── include/
+│   └── coursesClass.h
+├── src/
+│   ├── main.cpp
+│   └── coursesClass.cpp
+├── assets/
+│   └── Coursera.csv
+└── build/  # This directory will be created by the Makefile
+```
 ## 🔑 Key Features
 
 - **CSV File Handling**: Efficiently reads and processes CSV files.

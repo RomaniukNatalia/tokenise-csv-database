@@ -19,12 +19,17 @@ $(EXEC): $(OBJS)
 	$(CXX) $(CXXFLAGS) -o $@ $^
 
 # Rule to compile object files
-build/%.o: src/%.cpp
+build/%.o: src/%.cpp | build
 	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Rule to create the build directory
+build:
+	mkdir -p build
 
 # Clean up object files and executable
 clean:
 	rm -f $(OBJS) $(EXEC)
+	rm -rf build
 
 # Run the program
 run: $(EXEC)

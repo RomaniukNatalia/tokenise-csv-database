@@ -301,7 +301,7 @@ void SummaryStatisctics(std::vector<coursesClass>& courses)
 }
 
 int main(){
-    std::string csvFilename{"Coursera.csv"};
+    std::string csvFilename{"assets/Coursera.csv"};
     std::vector<coursesClass> courses;
 
     /**Reading in lines, tokenising and converting data, exception handling,
